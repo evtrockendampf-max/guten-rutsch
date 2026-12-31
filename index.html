@@ -139,6 +139,7 @@ const J={
 // Persönliche Links: ?l zeigt bei der eigenen Nummer die Überraschung, sonst den Vorsatz aus SONST
 const GAST={
 l:{nr:'30',kopf:'Mein Vorsatz für 2027:\nOlli und Bianca bei Care’s Imbiss auf eine Currywurst mit Pommes einladen!',text:'Widerspruch zwecklos. Guten Appetit!'}};
+GAST.p2={...GAST.l,nr:'33'};
 const SONST={kopf:'Mein Vorsatz für 2027:\nMehr Geld, mehr Urlaub und mehr Sex!',text:'Klingt super! Aber ist das wirklich deine Nummer?'};
 const gast=GAST[location.search.slice(1).split('&')[0]];
 for(const n of gast?['taste_an','gehen','jubeln']:['taste_an'])new Image().src=n+'.webp';
