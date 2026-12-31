@@ -4,25 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guten Rutsch von Oliver & Bianca</title>
-<meta name="claude:search" content="Lustiger Neujahrsgruß von Oliver und Bianca: ein rotes Retro-Telefon mit Partyhut. Man tippt die letzten zwei Ziffern der eigenen Handynummer und erfährt, was man 2027 bekommt, dazu gibt es einen Spruch, Tastentöne und Konfetti. Orakel, Neujahrsspiel, Silvestergruß.">
+<meta name="claude:search" content="Lustiger Neujahrsgruß von Oliver und Bianca: ein goldenes Glitzer-Telefon mit Partyhut vor Feuerwerk. Man tippt die letzten zwei Ziffern der eigenen Handynummer und erfährt, was man 2027 bekommt, dazu gibt es einen Spruch, Tastentöne und Konfetti. Orakel, Neujahrsspiel, Silvestergruß.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Guten Rutsch von Oliver &amp; Bianca">
 <meta property="og:description" content="Tippe deine zwei letzten Handyziffern ein: Wovon bekommst du 2027 mehr?">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://evtrockendampf-max.github.io/guten-rutsch/">
-<meta property="og:image" content="https://evtrockendampf-max.github.io/guten-rutsch/vorschau.jpg">
+<meta property="og:image" content="https://evtrockendampf-max.github.io/guten-rutsch/vorschau-silvester.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Outfit:wght@500;700&family=Shrikhand&display=swap">
 <style>
-html{font-size:clamp(8.2px,min(100vw/39,100dvh/70),16px);background:#0f5257}
+html{font-size:clamp(8.2px,min(100vw/40,100dvh/73),16px);background:linear-gradient(#170b33,#3b1550 60%,#6b1f4f) fixed}
 *{box-sizing:border-box}
+html{overflow-x:clip}
 body{margin:0;min-height:100dvh;display:grid;place-items:center;overflow-x:clip;color-scheme:light;color:#3a0f12;
- background:radial-gradient(circle at 50% 35%,#1c7a7b,#0f5257 70%);font:500 1.45rem/1.3 Outfit,system-ui,sans-serif}
-main{position:relative;width:39rem;height:69rem}
-main>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-#card{position:absolute;left:5.4rem;top:14rem;width:28.2rem;height:19.2rem;padding:1rem 1.1rem;border-radius:1.6rem;background:#fff6e0;
- box-shadow:inset 0 .3rem .8rem #6b1d1766,0 .15rem 0 #ff8a75;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;text-align:center}
+ font:500 1.45rem/1.3 Outfit,system-ui,sans-serif}
+main{position:relative;width:39rem;height:69rem;margin-top:3.5rem}
+.teil{position:absolute;left:-2rem;top:-3.5rem;width:43rem;height:73rem}
+#card{position:absolute;left:5.4rem;top:14rem;width:28.2rem;height:19.2rem;padding:1rem 1.1rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;text-align:center}
 #nr{display:flex;gap:.5rem}
 #nr span{width:2.9rem;height:3.3rem;border-radius:.6rem;background:#3a0f12;color:#ffc93f;font:2.1rem/3.3rem "Bowlby One",Impact,sans-serif}
 h1{margin:0;font:400 1.95rem/1.15 "Bowlby One",Impact,sans-serif;white-space:pre-line}
@@ -30,51 +30,52 @@ h1.ask{font-size:1.62rem;line-height:1.25;white-space:normal}
 p{margin:0;text-wrap:balance}
 p:empty{display:none}
 #keys{position:absolute;left:4.7rem;top:34.4rem;width:29.6rem;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
-button{height:5.7rem;border:0;padding:0;border-radius:1.3rem;cursor:pointer;color:#3a0f12;background:linear-gradient(#fffaf0,#f6dfb4);
- box-shadow:0 .5rem 0 #c79a5b,0 .8rem .8rem #5a0f0c88,inset 0 .15rem 0 #fff;font:700 1.35rem/1.1 Outfit,system-ui,sans-serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{height:5.7rem;border:0;padding:0;border-radius:1.5rem;cursor:pointer;color:#3a0f12;background:url(taste.webp) center/100% 100%;
+ box-shadow:0 .4rem .6rem #4a2406aa;font:700 1.35rem/1.1 Outfit,system-ui,sans-serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 button b{display:block;font:400 2.3rem/1.1 "Bowlby One",Impact,sans-serif}
 button:has(span) b{font-size:3.2rem}
 button span{display:none}
 .show .on b{font-size:2.3rem}
 .show .on span{display:inline}
-button.on{background:linear-gradient(#ffd75e,#ffb81f)}
-button:active,button.push{transform:translateY(.4rem);box-shadow:0 .1rem 0 #c79a5b,inset 0 .15rem 0 #fff}
+.gast .on b{font-size:3.2rem}
+.gast .on span{display:none}
+button.on{background-image:url(taste_an.webp)}
+button:active,button.push{transform:scale(.95);box-shadow:0 .1rem .2rem #4a2406}
 button:focus-visible{outline:.3rem solid #fff;outline-offset:.2rem}
 footer{position:absolute;left:3rem;right:3rem;top:61.3rem;text-align:center;color:#fff6e0;font-weight:700;font-size:1.5rem;line-height:1.1}
 footer strong{display:block;font:400 3.1rem/1.15 Shrikhand,Georgia,serif;color:#fff6e0}
-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
-#horn{transform-origin:195px 90px}
+canvas{z-index:1;position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#f{z-index:-1}
+#horn{transform-origin:50% 17%}
+#man{--weg:calc(50vw + 14rem);display:none;position:absolute;left:6.5rem;top:32.6rem;width:26rem;height:28.6rem;pointer-events:none;filter:drop-shadow(0 .5rem .5rem #2a0a1a99)}
+#man i{position:absolute;inset:0;background-size:500% 400%;animation:bx .175s steps(5) infinite,by .7s steps(4) infinite}
+#man .geh{background-image:url(gehen.webp);visibility:hidden}
+#man .jub{background-image:url(jubeln.webp);animation-duration:.225s,.9s}
+.gast #man{display:block;animation:weg 10.6s linear both}
+.gast .geh{animation:bx .175s steps(5) infinite,by .7s steps(4) infinite,geh 10.6s step-end both!important}
+.gast .jub{animation:bx .225s steps(5) infinite,by .9s steps(4) infinite,jub 10.6s step-end both!important}
+@keyframes bx{to{background-position-x:125%}}
+@keyframes by{to{background-position-y:133.333%}}
+@keyframes weg{0%{transform:translateX(calc(-1*var(--weg)))}30%,70%{transform:none}100%{transform:translateX(var(--weg))}}
+@keyframes geh{0%{visibility:visible}30%{visibility:hidden}70%,100%{visibility:visible}}
+@keyframes jub{0%{visibility:hidden}30%{visibility:visible}70%,100%{visibility:hidden}}
 .ring #horn{animation:ring .7s linear}
 .ring #card{animation:none}
 .show h1,.show p{animation:pop .35s cubic-bezier(.2,1.6,.4,1) both}
 .show p{animation-delay:.12s}
 @keyframes ring{0%,100%{transform:none}10%,50%,90%{transform:translateY(-9px) rotate(-3deg)}30%,70%{transform:translateY(-9px) rotate(3deg)}}
 @keyframes pop{from{transform:scale(.7);opacity:0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}canvas{display:none}}
+@media(prefers-reduced-motion:reduce){*,.gast #man i{animation:none!important}canvas{display:none}}
 </style>
 </head>
 <body>
+<canvas id="f" aria-hidden="true"></canvas>
 <main id="tel">
-<svg viewBox="0 0 390 690" aria-hidden="true">
- <defs>
-  <linearGradient id="r" x2="0" y2="1"><stop stop-color="#f4583f"/><stop offset=".5" stop-color="#dd3527"/><stop offset="1" stop-color="#b3211c"/></linearGradient>
-  <linearGradient id="h" x2="0" y2="1"><stop stop-color="#ff7d61"/><stop offset=".35" stop-color="#e23c2b"/><stop offset="1" stop-color="#94160f"/></linearGradient>
-  <pattern id="s" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#ffc93f" d="M0 0h16v16H0z"/><path fill="#1c7a7b" d="M0 0h16v7H0z"/></pattern>
- </defs>
- <ellipse cx="195" cy="678" rx="185" ry="12" fill="#06292c" opacity=".55"/>
- <path id="cord" fill="none" stroke="#94160f" stroke-width="5" stroke-linecap="round"/>
- <path d="M92 108H298Q346 108 351 160L378 630Q381 678 334 678H56Q9 678 12 630L39 160Q44 108 92 108Z" fill="url(#r)"/>
- <path d="M96 113H294Q340 113 345 160" fill="none" stroke="#ff9d88" stroke-width="3" stroke-linecap="round"/>
- <path d="M108 112V84q0-9 10-9h16q10 0 10 9v28zM246 112V84q0-9 10-9h16q10 0 10 9v28z" fill="#a81d17"/>
- <g id="horn">
-  <path d="M14 104Q8 46 66 44H324Q382 46 376 104Q375 130 350 130H312Q292 130 290 106Q288 88 268 88H122Q102 88 100 106Q98 130 78 130H40Q15 130 14 104Z" fill="url(#h)"/>
-  <path d="M34 72Q42 55 68 54H318" fill="none" stroke="#ffc4b5" stroke-width="5" stroke-linecap="round" opacity=".8"/>
-  <g transform="translate(66 22) rotate(14 300 46) scale(.78)"><path d="M272 49L300-8L328 49Q300 58 272 49Z" fill="url(#s)"/><circle cx="300" cy="-8" r="8" fill="#fff6e0"/></g>
- </g>
-</svg>
+<img class="teil" src="koerper.webp" alt=""><img class="teil" id="horn" src="hoerer.webp" alt="">
 <div id="card" aria-live="polite"><div id="nr"><span></span><span></span></div><h1 class="ask"></h1><p></p></div>
 <div id="keys"></div>
 <footer>Guten Rutsch wünschen<strong>Oliver &amp; Bianca</strong></footer>
+<div id="man" aria-hidden="true"><i class="geh"></i><i class="jub"></i></div>
 </main>
 <canvas id="c" aria-hidden="true"></canvas>
 <script>
@@ -137,12 +138,15 @@ const J={
 '88':'Der Bademeister kennt dich jetzt beim Vornamen.',
 '89':'Er hält dir das Handtuch und schaut höflich aufs Meer.',
 '99':'Einer bringt dir das Bier. Der andere lobt dich fürs Trinken.'};
+// Persönliche Links: ?l zeigt bei der eigenen Nummer die Überraschung, sonst die normalen Sprüche
+const GAST={
+l:{nr:'30',kopf:'Mehr Currywurst\nfür Olli & Bianca!',text:'Das Schicksal hat gesprochen: Du lädst uns beim Carry auf eine Currywurst mit Pommes ein. Widerspruch zwecklos!'}};
+const gast=GAST[location.search.slice(1).split('&')[0]];
+for(const n of gast?['taste_an','gehen','jubeln']:['taste_an'])new Image().src=n+'.webp';
 const $=s=>document.querySelector(s),tel=$('#tel'),keys=$('#keys'),h=$('h1'),p=$('#card p'),box=document.querySelectorAll('#nr span');
 const ASK='Tippe die letzten zwei Ziffern deiner Handynummer ein. Dann siehst du, wovon du 2027 mehr bekommst!';
 let typed='',timer,ac;
 
-let d='M30 126';for(let i=0;i<34;i++)d+=`c-22 2-22 22-1 22c14 0 12-13 1.2-10`;
-$('#cord').setAttribute('d',d);
 keys.innerHTML=[...'123456789*0#'].map(k=>`<button data-k="${k}"${k=='*'?' aria-label="Neu anfangen"':k=='#'?' aria-label="Konfetti"':''}><b>${k}</b>${k=='*'?'Neu':k=='#'?'Konfetti':`<span>${W[k]}</span>`}</button>`).join('');
 
 function tone(fs,t=0,len=.14,vol=.08){
@@ -154,6 +158,10 @@ function clear(text=ASK){
 }
 function reveal(){
  const [a,b]=typed;
+ if(typed==gast?.nr){
+  h.className='';h.textContent=gast.kopf;p.textContent=gast.text;tel.className='show gast';confetti(110,['🍟','🌭','🎉','🍟']);
+  return [523,523,523,698,880,784,698,880,1047].forEach((f,i)=>tone([f,f*1.5],i*.13,.3));
+ }
  h.className='';h.textContent=a==b?`Doppelt so viel\n${W[a]}!`:`Mehr ${W[a]},\nmehr ${W[b]}!`;
  p.textContent=J[[a,b].sort().join('')];tel.className='show';confetti(90);
  [523,659,784,1047].forEach((f,i)=>tone([f],i*.09,.35));
@@ -172,18 +180,28 @@ function press(k){
 keys.onclick=e=>{const b=e.target.closest('button');b&&press(b.dataset.k)};
 addEventListener('keydown',e=>{if(/^[0-9*#]$/.test(e.key)&&!e.metaKey&&!e.ctrlKey)press(e.key)});
 
-const c=$('#c'),x=c.getContext('2d');let bits=[],run=0;
-function confetti(n){
- c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;
- for(let i=0;i<n;i++){const l=i%2;bits.push({x:l?0:innerWidth,y:innerHeight*.45,u:(l?1:-1)*(80+Math.random()*innerWidth*1.1),v:-250-Math.random()*innerHeight*.8,r:Math.random()*6,w:Math.random()*9-4,s:6+Math.random()*7,c:['#ffc93f','#fff6e0','#ff8a75','#4fc1b5'][i%4]})}
+const c=$('#c'),x=c.getContext('2d'),f=$('#f'),y=f.getContext('2d'),R=Math.random;let bits=[],funken=[],bald=.3;
+const K=Math.min(2,devicePixelRatio);
+function size(){for(const q of [c,f]){q.width=innerWidth*K;q.height=innerHeight*K}}
+size();addEventListener('resize',size);
+function confetti(n,emoji){
+ for(let i=0;i<n;i++){const l=i%2;bits.push({x:l?0:innerWidth,y:innerHeight*.45,u:(l?1:-1)*(80+R()*innerWidth*1.1),v:-250-R()*innerHeight*.8,r:R()*6,w:R()*9-4,s:6+R()*7,e:emoji?.[i%4],c:['#ffc93f','#fff6e0','#ff5d7a','#4fc1b5'][i%4]})}
  bits=bits.slice(-300);
- if(!run&&!window.film){run=1;let o=performance.now();requestAnimationFrame(function f(t){step(Math.min(.04,(t-o)/1000));o=t;if(bits.length)requestAnimationFrame(f);else run=0})}
+}
+function rakete(){
+ const X=R()*innerWidth,Y=innerHeight*(.02+R()*.4),h=[45,340,185,280,20][R()*5|0],g=Math.min(innerWidth,700)*(.25+R()*.3);
+ for(let i=0;i<60;i++){const a=i/60*Math.PI*2,s=g*(i%3?1:.6)*(.9+R()*.2);funken.push({x:X,y:Y,u:Math.cos(a)*s,v:Math.sin(a)*s,t:1.7,h})}
 }
 function step(dt){
- const k=devicePixelRatio;x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,innerWidth,innerHeight);
- bits=bits.filter(b=>b.y<innerHeight+20);
- for(const b of bits){b.v+=750*dt;b.u*=1-1.2*dt;b.x+=b.u*dt;b.y+=b.v*dt;b.r+=b.w*dt;x.save();x.translate(b.x,b.y);x.rotate(b.r);x.scale(1,Math.cos(b.r*2));x.fillStyle=b.c;x.fillRect(-b.s/2,-b.s/3,b.s,b.s*.66);x.restore()}
+ for(const q of [x,y]){q.setTransform(K,0,0,K,0,0);q.clearRect(0,0,innerWidth,innerHeight)}
+ if((bald-=dt)<0){rakete();bald=.5+R()*.9}
+ funken=funken.filter(b=>(b.t-=dt)>0);y.lineWidth=2.2;y.lineCap='round';
+ for(const b of funken){b.u*=1-1.6*dt;b.v=b.v*(1-1.6*dt)+60*dt;b.x+=b.u*dt;b.y+=b.v*dt;y.strokeStyle=`hsl(${b.h} 100% 72%/${Math.min(1,b.t)})`;y.beginPath();y.moveTo(b.x,b.y);y.lineTo(b.x-b.u*.07,b.y-b.v*.07);y.stroke()}
+ bits=bits.filter(b=>b.y<innerHeight+30);
+ for(const b of bits){b.v+=750*dt;b.u*=1-1.2*dt;b.x+=b.u*dt;b.y+=b.v*dt;b.r+=b.w*dt;x.save();x.translate(b.x,b.y);x.rotate(b.r);
+  if(b.e){x.font=b.s*2.2+'px sans-serif';x.fillText(b.e,0,0)}else{x.scale(1,Math.cos(b.r*2));x.fillStyle=b.c;x.fillRect(-b.s/2,-b.s/3,b.s,b.s*.66)}x.restore()}
 }
+if(!window.film&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let o=performance.now();requestAnimationFrame(function l(t){step(Math.max(0,Math.min(.04,(t-o)/1000)));o=t;requestAnimationFrame(l)})}
 clear();
 window.neujahr={W,J,press,clear,reveal,step,confetti};
 }
