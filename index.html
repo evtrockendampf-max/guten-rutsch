@@ -141,10 +141,14 @@ const GAST={
 l:{nr:'30',kopf:'Mein Vorsatz für 2027:\nOlli und Bianca bei Care’s Imbiss auf eine Currywurst mit Pommes einladen!',text:'Widerspruch zwecklos. Guten Appetit!'}};
 GAST.p2={...GAST.l,nr:'33'};
 GAST.p3={...GAST.l,nr:'70'};
+GAST.f={nr:'67',kopf:'Mein Vorsatz für 2027:\nRufen Olli oder Bianca an, bekommen sie sofort einen Friseurtermin!',text:'Auch wenn der Laden brechend voll ist. Versprochen ist versprochen, ritsche ratsche!',
+ figur:'_f',regen:['✂️','💈','💇','🎉'],sonst:{kopf:'Mein Vorsatz für 2027:\nMehr Geld und mehr Sex!',text:'Klingt super! Aber ist das wirklich deine Nummer?'}};
 const SONST={kopf:'Mein Vorsatz für 2027:\nMehr Geld, mehr Urlaub und mehr Sex!',text:'Klingt super! Aber ist das wirklich deine Nummer?'};
 const gast=GAST[location.search.slice(1).split('&')[0]];
-for(const n of gast?['taste_an','gehen','jubeln']:['taste_an'])new Image().src=n+'.webp';
+const FIGUR=gast?['gehen','jubeln'].map(n=>n+(gast.figur??'')+'.webp'):[];
+for(const n of ['taste_an.webp',...FIGUR])new Image().src=n;
 const $=s=>document.querySelector(s),tel=$('#tel'),keys=$('#keys'),h=$('h1'),p=$('#card p'),box=document.querySelectorAll('#nr span');
+FIGUR.forEach((n,i)=>document.querySelectorAll('#man i')[i].style.backgroundImage=`url(${n})`);
 const ASK='Tippe die letzten zwei Ziffern deiner Handynummer ein. Dann siehst du, '+(gast?'was dein guter Vorsatz für 2027 ist!':'wovon du 2027 mehr bekommst!');
 let typed='',timer,ac;
 
@@ -160,11 +164,11 @@ function clear(text=ASK){
 function reveal(){
  const [a,b]=typed;
  if(gast&&typed!=gast.nr){
-  h.textContent=SONST.kopf;p.textContent=SONST.text;tel.className='show fest';confetti(90);
+  const s=gast.sonst??SONST;h.textContent=s.kopf;p.textContent=s.text;tel.className='show fest';confetti(90);
   return [523,659,784,1047].forEach((f,i)=>tone([f],i*.09,.35));
  }
  if(gast){
-  h.textContent=gast.kopf;p.textContent=gast.text;tel.className='show fest gast';confetti(110,['🍟','🌭','🎉','🍟']);
+  h.textContent=gast.kopf;p.textContent=gast.text;tel.className='show fest gast';confetti(110,gast.regen??['🍟','🌭','🎉','🍟']);
   return [523,523,523,698,880,784,698,880,1047].forEach((f,i)=>tone([f,f*1.5],i*.13,.3));
  }
  h.className='';h.textContent=a==b?`Doppelt so viel\n${W[a]}!`:`Mehr ${W[a]},\nmehr ${W[b]}!`;
